@@ -29,18 +29,11 @@
   ],
   "projects": [
     {
-      "title": "FaultBrief",
-      "titleLink": "https://www.FaultBrief.com/",
-      "subtitle": "An evidence-driven AI investigator for customer-specific SaaS failures",
-      "description": "Built **FaultBrief’s AI investigator** with asynchronous workers, diagnostic tools, and **RAG** for evidence-backed root-cause reports. Fine-tuned a router with **PEFT/LoRA** and implemented secure workspace access with automated testing enforced through CI.",
-      "tags": [
-        "FastAPI",
-        "AI Agents",
-        "RAG",
-        "Pydantic",
-        "Hugging Face",
-        "PEFT / LoRA"
-      ]
+      "title": "BugBrief",
+      "titleLink": "https://bugbrief-three.vercel.app/",
+      "subtitle": "An AI tool that turns rough bug notes into structured reports",
+      "description": "Fine-tuned **FLAN-T5 with LoRA** and compared it with a one-shot baseline on unseen tickets. Served the model through **FastAPI** and built a dashboard to review and save structured bug reports alongside the original notes.",
+      "tags": ["Python", "FLAN-T5", "LoRA", "LLM Evaluation", "FastAPI", "Nuxt"]
     },
     {
       "title": "PeerSlot",

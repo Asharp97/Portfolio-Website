@@ -29,6 +29,13 @@
   ],
   "projects": [
     {
+      "title": "BugBrief",
+      "titleLink": "https://bugbrief-three.vercel.app/",
+      "subtitle": "Ham hata notlarını yapılandırılmış raporlara dönüştüren yapay zekâ aracı",
+      "description": "**FLAN-T5’e LoRA ile ince ayar uyguladım** ve sonuçları, eğitimde kullanılmayan hata bildirimlerinde tek örnekli istem kullanan temel modelle karşılaştırdım. Modeli **FastAPI** ile sundum ve raporları özgün notlarla birlikte inceleyip kaydeden bir panel geliştirdim.",
+      "tags": ["Python", "FLAN-T5", "LoRA", "LLM Değerlendirme", "FastAPI", "Nuxt"]
+    },
+    {
       "title": "FaultBrief",
       "titleLink": "https://www.FaultBrief.com/",
       "subtitle": "SaaS hatalarını kanıta dayalı olarak araştıran yapay zekâ platformu",
