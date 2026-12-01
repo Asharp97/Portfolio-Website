@@ -85,20 +85,26 @@
   ],
   "certificates": [
     {
+      "title": "Generative AI with Large Language Models (LLMs)",
+      "subtitle": "Coursera | DeepLearning.AI & AWS",
+      "subtitleLink": "https://www.coursera.org/learn/generative-ai-with-llms",
+      "description": "Completed the **Generative AI with Large Language Models (LLMs)** course on Coursera, covering **Transformer Architectures, Prompt Engineering, Fine-Tuning, and RLHF**. Gained knowledge of **LLM optimization and deployment**, strengthening my technical expertise in developing scalable generative AI solutions."
+    },
+    {
       "title": "IBM Java Developer Professional Certificate",
-      "subtitle": "Coursera",
+      "subtitle": "Coursera | IBM",
       "subtitleLink": "https://www.coursera.org/account/accomplishments/specialization/8PX504Z0ZOIL",
       "description": "Mastered **Core Java**, **Spring Boot**, and **Microservices** to develop scalable enterprise applications. Focused on **RESTful APIs**, **Docker**, and **Kubernetes** for cloud-native deployment, implementing robust backend logic and automated testing frameworks."
     },
     {
       "title": "Meta Front-End Developer Professional Certificate",
-      "subtitle": "Coursera",
+      "subtitle": "Coursera | Meta",
       "subtitleLink": "https://www.coursera.org/account/accomplishments/professional-cert/B7PN8H13YG4T",
       "description": "Completed the **Meta Front-End Developer Professional Certificate** on Coursera, mastering **HTML, CSS, JavaScript**, and **React** to build responsive, user-friendly web applications. Gained practical experience through hands-on projects and real-world scenarios."
     },
     {
       "title": "Google Cloud Console Skill Badges",
-      "subtitle": "Credly",
+      "subtitle": "Credly | Google",
       "subtitleLink": "https://www.credly.com/users/ali-elsayed.b0f75bda",
       "description": "Completed multiple **GCP skill badges** in areas like **Machine Learning Fundamentals** and **Data Engineering**, showcasing hands-on cloud expertise and practical understanding of real-world AI pipelines."
     }

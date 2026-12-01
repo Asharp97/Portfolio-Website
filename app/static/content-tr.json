@@ -33,20 +33,13 @@
       "titleLink": "https://bugbrief-three.vercel.app/",
       "subtitle": "Ham hata notlarını yapılandırılmış raporlara dönüştüren yapay zekâ aracı",
       "description": "**FLAN-T5’e LoRA ile ince ayar uyguladım** ve sonuçları, eğitimde kullanılmayan hata bildirimlerinde tek örnekli istem kullanan temel modelle karşılaştırdım. Modeli **FastAPI** ile sundum ve raporları özgün notlarla birlikte inceleyip kaydeden bir panel geliştirdim.",
-      "tags": ["Python", "FLAN-T5", "LoRA", "LLM Değerlendirme", "FastAPI", "Nuxt"]
-    },
-    {
-      "title": "FaultBrief",
-      "titleLink": "https://www.FaultBrief.com/",
-      "subtitle": "SaaS hatalarını kanıta dayalı olarak araştıran yapay zekâ platformu",
-      "description": "**FaultBrief’i**, asenkron işçiler, tanılama araçları ve **RAG** ile kök neden raporları üreten bir yapay zekâ platformu olarak geliştirdim. **PEFT/LoRA** ile yönlendirme modeline ince ayar uyguladım; güvenli erişim ve CI üzerinden otomatik testler ekledim.",
       "tags": [
+        "Python",
+        "FLAN-T5",
+        "LoRA",
+        "LLM Değerlendirme",
         "FastAPI",
-        "AI Agents",
-        "RAG",
-        "Pydantic",
-        "Hugging Face",
-        "PEFT / LoRA"
+        "Nuxt"
       ]
     },
     {
@@ -97,20 +90,26 @@
   ],
   "certificates": [
     {
+      "title": "Generative AI with Large Language Models (LLMs)",
+      "subtitle": "Coursera | DeepLearning.AI & AWS",
+      "subtitleLink": "https://www.coursera.org/learn/generative-ai-with-llms",
+      "description": "Coursera üzerinde **Generative AI with Large Language Models (LLMs)** eğitimini tamamladım. **Transformer mimarileri, Prompt Engineering, Fine-Tuning ve RLHF** konularında bilgi edindim. Ayrıca **LLM optimizasyonu ve deployment** süreçlerini öğrenerek üretken yapay zekâ çözümleri geliştirme konusundaki teknik yetkinliğimi güçlendirdim."
+    },
+    {
       "title": "IBM Java Developer Professional Certificate",
-      "subtitle": "Coursera",
+      "subtitle": "Coursera | IBM",
       "subtitleLink": "https://www.coursera.org/account/accomplishments/specialization/8PX504Z0ZOIL",
       "description": "Ölçeklenebilir kurumsal uygulamalar geliştirmek için **Java**, **Spring Boot** ve **Mikroservis** mimarilerinde uzmanlık kazandım. Bulut tabanlı dağıtım için **RESTful API'lar**, **Docker** ve **Kubernetes** konularına odaklanarak; güçlü backend mantığı ve otomatik test çerçeveleri uygulama becerisi edindim."
     },
     {
       "title": "Meta Front-End Developer Professional Certificate",
-      "subtitle": "Coursera",
+      "subtitle": "Coursera | Meta",
       "subtitleLink": "https://www.coursera.org/account/accomplishments/professional-cert/B7PN8H13YG4T",
       "description": "Coursera üzerinde **Meta Front-End Developer Professional Certificate** programını tamamladım. **HTML, CSS, JavaScript** ve **React** kullanarak duyarlı ve kullanıcı dostu web uygulamaları geliştirme konusunda uzmanlık kazandım. Uygulamalı projeler ve gerçek dünya senaryoları sayesinde pratik deneyim edindim."
     },
     {
       "title": "Google Cloud Console Skill Badges",
-      "subtitle": "Credly",
+      "subtitle": "Credly | Google",
       "subtitleLink": "https://www.credly.com/users/ali-elsayed.b0f75bda",
       "description": "**Machine Learning Fundamentals** ve **Data Engineering** gibi alanlarda birden fazla **GCP yetkinlik rozeti** tamamladım. Bu rozetler, bulut teknolojilerinde uygulamalı uzmanlığımı ve gerçek dünya yapay zeka süreçlerine dair pratik anlayışımı göstermektedir."
     }
